@@ -14,7 +14,7 @@ A passion for software development. My enthusiasm lies in dreaming up innovative
 
 <div align="center">
 <a href="https://github.com/rahmatez">
-  <img align="center" src="https://github-readme-stats-eight-eosin-42.vercel.app/api?username=rahmatez&count_private=true&show_icons=true&theme=shades-of-purple&include_all_commits=true" />
+  <img align="center" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rahmatez&count_private=true&show_icons=true&theme=shades-of-purple&include_all_commits=true" />
 </a>
   
 <!-- <a href="https://github.com/rahmatez">
